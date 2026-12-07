@@ -18,7 +18,7 @@ import PackageDescription
 
 let package = Package(
   name: "BidMachineAdapter",
-  platforms: [.iOS(.v13)],
+  platforms: [.iOS(.v15)],
   products: [
     .library(
       name: "BidMachineAdapterTarget",
@@ -28,7 +28,7 @@ let package = Package(
   dependencies: [
     .package(
       url: "https://github.com/bidmachine/BidMachine-SPM.git",
-      exact: "3.8.2"
+      exact: "4.0.0"
     ),
     .package(
       url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git",
@@ -48,7 +48,7 @@ let package = Package(
     .binaryTarget(
       name: "BidMachineAdapter",
       url:
-        "https://dl.google.com/googleadmobadssdk/mediation/ios/bidmachine/BidMachineAdapter-3.8.2.0.zip",
+        "https://dl.google.com/googleadmobadssdk/mediation/ios/bidmachine/BidMachineAdapter-4.0.0.0.zip",
       checksum: "25347f6a0bea5a40636aca11855f9d566b7edbe2543e0f6ae2e6d001caf6ec25"
     ),
   ]
