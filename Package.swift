@@ -49,7 +49,7 @@ let package = Package(
       name: "BidMachineAdapter",
       url:
         "https://dl.google.com/googleadmobadssdk/mediation/ios/bidmachine/BidMachineAdapter-4.0.0.0.zip",
-      checksum: "25347f6a0bea5a40636aca11855f9d566b7edbe2543e0f6ae2e6d001caf6ec25"
+      checksum: "fab76f10ce29ba1fcee1f918e67fa0efcd73f4640b150da4cc4312792a531263"
     ),
   ]
 )
